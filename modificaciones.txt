@@ -1,1 +1,10 @@
+<<<<<<< HEAD
+Prompt sencillo en cuaderno jupyter - Commit 1
+=======
+Creación y organización proyecto base - Commit 1
+Mapa base OSM - Commit 1
+Mapa base OSM - Commit 2
+Intro, resumen y palabras clave - Commit 1
+Intro, resumen y palabras clave - Commit 2
+>>>>>>> 35cbaf144b49624990e71edee3fdec2f824f1779
 Prompt sencillo en cuaderno jupyter - Commit 1
